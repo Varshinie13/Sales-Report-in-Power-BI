@@ -61,7 +61,7 @@ Challenges Faced:
   
 Conclusion:
 
-     The Power BI dashboard successfully provides meaningful insights into sales performance, profit distribution, and trends. It helps stakeholders make informed decisions by presenting data in an interactive and visually appealing manner.
+   The Power BI dashboard successfully provides meaningful insights into sales performance, profit distribution, and trends. It helps stakeholders make informed decisions by presenting data in an interactive and visually appealing manner.
      
 Tools Used:
 
