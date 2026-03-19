@@ -53,15 +53,17 @@ The dataset used consists of the following key fields:
 
 Dashboard Design
      A background image was applied to enhance the visual appearance of the dashboard. Proper alignment, colour themes, and spacing were maintained to ensure readability and professional presentation.
-Challenges Faced
+     
+Challenges Faced:
 
-- Map visualization could not be enabled due to organizational restrictions
 - Data relationships had to be established between multiple tables
 - Proper sorting of month names required additional columns
-Conclusion
+  
+Conclusion:
 
      The Power BI dashboard successfully provides meaningful insights into sales performance, profit distribution, and trends. It helps stakeholders make informed decisions by presenting data in an interactive and visually appealing manner.
-Tools Used
+     
+Tools Used:
 
 - Microsoft Power BI Desktop
 - Microsoft Excel
