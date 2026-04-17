@@ -26,6 +26,11 @@ The dataset used consists of the following key fields:
 - City and State
 - Sales Target
 
+Dashboard:
+
+<img width="1291" height="737" alt="Screenshot 2026-03-19 054330" src="https://github.com/user-attachments/assets/35fc9fca-5b79-4274-9bd1-e389305b1003" />
+<img width="1279" height="900" alt="Screenshot 2026-03-19 054310" src="https://github.com/user-attachments/assets/a7b573a1-947f-4441-992a-8bed7fe1a298" />
+
 
 
  Dashboard Visualizations
